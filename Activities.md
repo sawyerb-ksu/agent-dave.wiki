@@ -16,9 +16,9 @@ The six timed activities total **55 minutes** inside the two-hour workshop. Setu
 
 Working in pairs? One person types, the other navigates, and you swap each loop. Edit every file in VS Code.
 
-Fell behind? [checkpoints/](https://github.com/thesawdawg/agent-dave/wiki/Checkpoints) has the finished files for each loop. Stuck? See [TROUBLESHOOTING.md](https://github.com/thesawdawg/agent-dave/wiki/Troubleshooting).
+Fell behind? [checkpoints/](https://github.com/sawyerb-ksu/agent-dave/wiki/Checkpoints) has the finished files for each loop. Stuck? See [TROUBLESHOOTING.md](https://github.com/sawyerb-ksu/agent-dave/wiki/Troubleshooting).
 
-**Choose your task on slide 5.** In VS Code, copy [templates/my-workshop.md](https://github.com/thesawdawg/agent-dave/blob/main/templates/my-workshop.md) to `my-workshop.md` at the top of the repo. Write one small task and what a correct result looks like. You will use that same task for your identity, skill, question-dialog exercise and final task test. Need an input? Use `samples/meeting-notes/` or [samples/student-email.md](https://github.com/thesawdawg/agent-dave/blob/main/samples/student-email.md) with the Loop 2 checkpoint skill.
+**Choose your task on slide 5.** In VS Code, copy [templates/my-workshop.md](https://github.com/sawyerb-ksu/agent-dave/blob/main/templates/my-workshop.md) to `my-workshop.md` at the top of the repo. Write one small task and what a correct result looks like. You will use that same task for your identity, skill, question-dialog exercise and final task test. Need an input? Use `samples/meeting-notes/` or [samples/student-email.md](https://github.com/sawyerb-ksu/agent-dave/blob/main/samples/student-email.md) with the Loop 2 checkpoint skill.
 
 **Where commands go:** a **shell** command runs in VS Code's terminal after you exit pi. A command beginning with `/` runs **inside pi**. When these instructions say exit pi, return to the shell before typing the next shell command.
 
@@ -32,11 +32,11 @@ Fell behind? [checkpoints/](https://github.com/thesawdawg/agent-dave/wiki/Checkp
 2. **Get DAVE and run setup.**
    - Linux or macOS:
      ```bash
-     git clone https://github.com/thesawdawg/agent-dave && cd agent-dave && ./setup.sh
+     git clone https://github.com/sawyerb-ksu/agent-dave && cd agent-dave && ./setup.sh
      ```
    - Windows PowerShell:
      ```powershell
-     git clone https://github.com/thesawdawg/agent-dave
+     git clone https://github.com/sawyerb-ksu/agent-dave
      cd agent-dave
      powershell -ExecutionPolicy Bypass -File setup.ps1
      ```
@@ -88,7 +88,7 @@ Keep this file open in VS Code for the remaining exercises.
 
 `AGENTS.md` describes the behavior you want. Those instructions are requests; tool restrictions and the guard enforce permissions. The guard is already loaded, and we inspect it in Loop 3.
 
-**Role ideas:** grant-writing helper, lab notebook keeper, course-site editor, advising FAQ desk, event planner. More prompts are in [samples/prompts.md](https://github.com/thesawdawg/agent-dave/blob/main/samples/prompts.md), and finished roles are in [examples/personas/](https://github.com/thesawdawg/agent-dave/wiki/Examples).
+**Role ideas:** grant-writing helper, lab notebook keeper, course-site editor, advising FAQ desk, event planner. More prompts are in [samples/prompts.md](https://github.com/sawyerb-ksu/agent-dave/blob/main/samples/prompts.md), and finished roles are in [examples/personas/](https://github.com/sawyerb-ksu/agent-dave/wiki/Examples).
 
 - **Done early?** Add a second rule and test it.
 - **Behind?** Copy `checkpoints/loop-1/AGENTS.md` over `AGENTS.md`.
@@ -108,7 +108,7 @@ Keep this file open in VS Code for the remaining exercises.
 **You should see:** DAVE reads your skill and saves a useful result that matches the input. Record its path and one check you made in `my-workshop.md`. A skill being loaded is only the first checkpoint.
 
 - **Skill doesn't fire?** Force it with `/skill:my-skill` to separate a discovery problem from a workflow problem. Improve the description, run `/reload`, and try again in natural words. Check the source if it loads but gives a poor result.
-- **Stuck for an idea?** Use `samples/meeting-notes/` or [samples/skill-ideas.md](https://github.com/thesawdawg/agent-dave/blob/main/samples/skill-ideas.md). The [full skill-designer guide](https://github.com/thesawdawg/agent-dave/wiki/Skill-Designer) is for deeper practice later.
+- **Stuck for an idea?** Use `samples/meeting-notes/` or [samples/skill-ideas.md](https://github.com/sawyerb-ksu/agent-dave/blob/main/samples/skill-ideas.md). The [full skill-designer guide](https://github.com/sawyerb-ksu/agent-dave/wiki/Skill-Designer) is for deeper practice later.
 - **Behind?** Customize the finished `student-email-reply` skill in `checkpoints/loop-2/` and use `samples/student-email.md`; still make one edit and check its result.
 
 A skill describes a workflow. It can use tools for live data or exact actions; those actions do not replace the workflow.
@@ -205,17 +205,17 @@ The repo QR opens the starter. **It does not include your workshop edits.**
 1. In VS Code, use **Reveal in File Explorer / Finder** (**Open Containing Folder** on Linux) to open the repo in the file manager.
 2. Copy `AGENTS.md`, your custom skill folder, `my-workshop.md`, and the sample input/output to your own storage. Preserve the skill folder so it can go back into `.pi/skills/`. Each partner takes a copy.
 3. Leave saved API keys and pi session logs out of that copy. On a shared machine, exit pi and run `./setup.sh --forget-key` in the shell (PowerShell: `./setup.ps1 -ForgetKey`).
-4. On your own computer, use [docs/build-your-own.md](https://github.com/thesawdawg/agent-dave/wiki/Build-Your-Own) to connect a model, then restore your files to the same places in the repo and run your task again.
+4. On your own computer, use [docs/build-your-own.md](https://github.com/sawyerb-ksu/agent-dave/wiki/Build-Your-Own) to connect a model, then restore your files to the same places in the repo and run your task again.
 
 ---
 
 ## After the workshop
 
-The finale's crew of DAVEs was a live demo; the worker files are in `.pi/agents/` (they need pi-subagents), and crew prompts are at the end of [samples/prompts.md](https://github.com/thesawdawg/agent-dave/blob/main/samples/prompts.md).
+The finale's crew of DAVEs was a live demo; the worker files are in `.pi/agents/` (they need pi-subagents), and crew prompts are at the end of [samples/prompts.md](https://github.com/sawyerb-ksu/agent-dave/blob/main/samples/prompts.md).
 
 The decision-model judge (slide 44) and mission-control dashboard (slide 45) are bonus material after the two-hour workshop. They are optional next steps.
 
-To rebuild DAVE on your own laptop, follow [docs/build-your-own.md](https://github.com/thesawdawg/agent-dave/wiki/Build-Your-Own). Some places to take him next:
+To rebuild DAVE on your own laptop, follow [docs/build-your-own.md](https://github.com/sawyerb-ksu/agent-dave/wiki/Build-Your-Own). Some places to take him next:
 
 | Who | Starter project | Parts |
 |---|---|---|

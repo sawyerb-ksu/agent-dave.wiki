@@ -1,6 +1,6 @@
 # Resources
 
-Where to go next: pi's own docs, the Agent Skills spec, and K-State Library guides. A printable version is in [presentation-resources/ai-workshop-resources.pdf](https://github.com/thesawdawg/agent-dave/blob/main/presentation-resources/ai-workshop-resources.pdf).
+Where to go next: pi's own docs, the Agent Skills spec, and K-State Library guides. A printable version is in [presentation-resources/ai-workshop-resources.pdf](https://github.com/sawyerb-ksu/agent-dave/blob/main/presentation-resources/ai-workshop-resources.pdf).
 
 **What a harness is**
 * General definition: *“An agent harness is the software layer that runs an agent session. It turns a language model into an agent by connecting the model to context and tools, coordinating the agent loop, and maintaining session state as the work progresses.”*

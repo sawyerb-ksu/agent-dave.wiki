@@ -1,6 +1,6 @@
 # pi command reference
 
-The output of `pi --help`, captured in November 2026. Options change between versions, so run `pi --help` (or `pi <command> --help`) for yours. A one-page printable version is in [presentation-resources/pi-cheat-sheet.pdf](https://github.com/thesawdawg/agent-dave/blob/main/presentation-resources/pi-cheat-sheet.pdf).
+The output of `pi --help`, captured in November 2026. Options change between versions, so run `pi --help` (or `pi <command> --help`) for yours. A one-page printable version is in [presentation-resources/pi-cheat-sheet.pdf](https://github.com/sawyerb-ksu/agent-dave/blob/main/presentation-resources/pi-cheat-sheet.pdf).
 
 pi – AI coding assistant with read, bash, edit, write tools
 

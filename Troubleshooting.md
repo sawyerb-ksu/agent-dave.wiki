@@ -49,4 +49,4 @@ Quick fixes for the things that most often go wrong in the workshop. If none of 
 
 ## Behind or lost?
 
-Copy the finished files for the loop you're on from [checkpoints/](https://github.com/thesawdawg/agent-dave/wiki/Checkpoints), run `/reload`, and keep going.
+Copy the finished files for the loop you're on from [checkpoints/](https://github.com/sawyerb-ksu/agent-dave/wiki/Checkpoints), run `/reload`, and keep going.

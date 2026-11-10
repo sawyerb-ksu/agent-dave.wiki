@@ -7,13 +7,13 @@ Everything from the workshop runs on your own computer. You need two things: thi
 Linux or macOS:
 
 ```bash
-git clone https://github.com/thesawdawg/agent-dave && cd agent-dave && ./setup.sh
+git clone https://github.com/sawyerb-ksu/agent-dave && cd agent-dave && ./setup.sh
 ```
 
 Windows (PowerShell):
 
 ```powershell
-git clone https://github.com/thesawdawg/agent-dave
+git clone https://github.com/sawyerb-ksu/agent-dave
 cd agent-dave
 powershell -ExecutionPolicy Bypass -File setup.ps1
 ```
@@ -78,7 +78,7 @@ pi
 
 Say yes when pi asks to trust the folder; that lets it load `.pi/`, where DAVE's settings, skills, MCP servers and guard live. Then say hello, and check `/model` shows the brain you picked.
 
-Something not working? See [TROUBLESHOOTING.md](https://github.com/thesawdawg/agent-dave/wiki/Troubleshooting).
+Something not working? See [TROUBLESHOOTING.md](https://github.com/sawyerb-ksu/agent-dave/wiki/Troubleshooting).
 
 ## 4. Make DAVE yours
 
@@ -89,7 +89,7 @@ Rebuild him in the same order as the workshop, one part at a time:
 | Part | What to change | File |
 |---|---|---|
 | ID badge | Rename him, give him a role from your work, add your rules | `AGENTS.md` |
-| Instruction manuals | Write a skill for a task you repeat. [skill-designer.md](https://github.com/thesawdawg/agent-dave/wiki/Skill-Designer) walks you through it in about 20 minutes | `.pi/skills/<name>/SKILL.md` |
+| Instruction manuals | Write a skill for a task you repeat. [skill-designer.md](https://github.com/sawyerb-ksu/agent-dave/wiki/Skill-Designer) walks you through it in about 20 minutes | `.pi/skills/<name>/SKILL.md` |
 | Drone | Connect the MCP servers you need, and remove the ones you don't | `.pi/mcp.json` |
 | Upgrade module | Ask DAVE to write an extension, then `/reload` | `.pi/extensions/*.ts` |
 | Safety interlock | Set how much he does without asking, and add your own rules | `.pi/guard.jsonc` |
@@ -97,10 +97,10 @@ Rebuild him in the same order as the workshop, one part at a time:
 
 More to practice on:
 
-- [examples/kits/](https://github.com/thesawdawg/agent-dave/wiki/Practice-Kits): three ready-made skills with sample data (webpage briefing, spreadsheet check, scan renamer).
-- [samples/](https://github.com/thesawdawg/agent-dave/tree/main/samples): messy meeting notes, prompts and skill ideas.
-- [resources.md](https://github.com/thesawdawg/agent-dave/wiki/Resources): pi's docs, the Agent Skills spec, and K-State Library guides.
-- [pi-cli-reference.md](https://github.com/thesawdawg/agent-dave/wiki/Pi-CLI-Reference): every `pi` command and option.
+- [examples/kits/](https://github.com/sawyerb-ksu/agent-dave/wiki/Practice-Kits): three ready-made skills with sample data (webpage briefing, spreadsheet check, scan renamer).
+- [samples/](https://github.com/sawyerb-ksu/agent-dave/tree/main/samples): messy meeting notes, prompts and skill ideas.
+- [resources.md](https://github.com/sawyerb-ksu/agent-dave/wiki/Resources): pi's docs, the Agent Skills spec, and K-State Library guides.
+- [pi-cli-reference.md](https://github.com/sawyerb-ksu/agent-dave/wiki/Pi-CLI-Reference): every `pi` command and option.
 
 ## 5. Keep it safe
 

@@ -20,8 +20,8 @@ To keep your own version, open both files side by side instead and copy just the
 
 These files don't load from here. pi only reads `AGENTS.md`, `.pi/skills/` and `.pi/extensions/` at the top of the repo, so nothing in `checkpoints/` changes DAVE until you copy it.
 
-For the final task test on slide 39, the Loop 2 skill and [samples/student-email.md](https://github.com/thesawdawg/agent-dave/blob/main/samples/student-email.md) are enough. Customize one instruction, run the task, check the draft against the email, then improve and rerun it. Record the result in `my-workshop.md`.
+For the final task test on slide 39, the Loop 2 skill and [samples/student-email.md](https://github.com/sawyerb-ksu/agent-dave/blob/main/samples/student-email.md) are enough. Customize one instruction, run the task, check the draft against the email, then improve and rerun it. Record the result in `my-workshop.md`.
 
 ## Nothing works on your machine?
 
-Pair up with a neighbor: one person types, the other navigates, and you swap each loop. Everything you build is in this repo, so you can redo it later from the take-home guide. See [TROUBLESHOOTING.md](https://github.com/thesawdawg/agent-dave/wiki/Troubleshooting) for quick fixes.
+Pair up with a neighbor: one person types, the other navigates, and you swap each loop. Everything you build is in this repo, so you can redo it later from the take-home guide. See [TROUBLESHOOTING.md](https://github.com/sawyerb-ksu/agent-dave/wiki/Troubleshooting) for quick fixes.

@@ -21,7 +21,7 @@ To see the safety interlock from slide 29b, run `/guard test rm events.ics` in p
 
 ## kits/: more skills to practice on
 
-Three ready-made skills with fictional sample data: **webpage-briefing**, **spreadsheet-check** and **scan-renamer**. Unlike the folders above, each kit is a project of its own: start pi inside the kit folder and its skill loads from `.agents/skills/`. See [kits/README.md](https://github.com/thesawdawg/agent-dave/wiki/Practice-Kits).
+Three ready-made skills with fictional sample data: **webpage-briefing**, **spreadsheet-check** and **scan-renamer**. Unlike the folders above, each kit is a project of its own: start pi inside the kit folder and its skill loads from `.agents/skills/`. See [kits/README.md](https://github.com/sawyerb-ksu/agent-dave/wiki/Practice-Kits).
 
 ## More
 

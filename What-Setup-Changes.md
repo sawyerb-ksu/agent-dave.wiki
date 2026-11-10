@@ -27,4 +27,4 @@ Setup opens the workshop folder in a separate profile named **DAVE**. The worksh
 
 Ask Sawyer before running setup if you want help understanding the changes or already use pi with your own configuration. You can participate with a partner on a lab machine.
 
-Read the scripts: [Linux/macOS setup](https://github.com/thesawdawg/agent-dave/blob/main/setup.sh), [Windows setup](https://github.com/thesawdawg/agent-dave/blob/main/setup.ps1), and [connection helper](https://github.com/thesawdawg/agent-dave/blob/main/scripts/connect.mjs).
+Read the scripts: [Linux/macOS setup](https://github.com/sawyerb-ksu/agent-dave/blob/main/setup.sh), [Windows setup](https://github.com/sawyerb-ksu/agent-dave/blob/main/setup.ps1), and [connection helper](https://github.com/sawyerb-ksu/agent-dave/blob/main/scripts/connect.mjs).
